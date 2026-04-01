@@ -4,9 +4,6 @@ from datetime import datetime
 # 页面设置
 st.set_page_config(page_title="AI课程作业", page_icon="🤖")
 
-# ======================
-# 在这里改你的学号和姓名
-# ======================
 st.title("🤖 简易AI问答助手")
 st.subheader("学号：在这里写你的学号")
 st.subheader("姓名：在这里写你的姓名")
